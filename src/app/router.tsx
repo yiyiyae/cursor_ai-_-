@@ -1,4 +1,4 @@
-import { createBrowserRouter, Navigate } from 'react-router-dom'
+import { createHashRouter, Navigate } from 'react-router-dom'
 import { AppLayout } from '../App'
 import { DashboardPage } from '../pages/dashboard/DashboardPage'
 import { FileListPage } from '../pages/files/FileListPage'
@@ -18,7 +18,7 @@ import { MockSessionPage } from '../pages/ai/MockSessionPage'
 import { InsightsPage } from '../pages/insights/InsightsPage'
 import { SettingsPage } from '../pages/settings/SettingsPage'
 
-export const router = createBrowserRouter([
+export const router = createHashRouter([
   { path: '/', element: <Navigate to="/dashboard" replace /> },
   {
     path: '/',
