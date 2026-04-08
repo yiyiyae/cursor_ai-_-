@@ -8,6 +8,17 @@
   </head>
   <body>
     <div id="root"></div>
+    <script>
+      if (window.location.protocol === 'file:') {
+        document.body.innerHTML =
+          '<div style="font-family: Arial, sans-serif; max-width: 760px; margin: 48px auto; line-height: 1.7; padding: 0 16px;">' +
+          '<h2>该项目不能通过双击 index.html 直接运行</h2>' +
+          '<p>这是一个 Vite + React 项目，需要通过开发服务器或构建产物访问。</p>' +
+          '<p><b>本地运行：</b>在项目目录执行 <code>npm install</code>、<code>npm run dev</code>，再打开终端输出的网址。</p>' +
+          '<p><b>线上访问：</b>请确保 GitHub Actions 最新部署为成功状态。</p>' +
+          '</div>';
+      }
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
